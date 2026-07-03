@@ -38,7 +38,10 @@ export default function Navbar() {
   }, []);
 
   return (
-    <nav className="fixed left-0 top-0 h-[100dvh] w-12 md:w-16 bg-transparent z-50 flex flex-col justify-between items-center py-4 select-none">
+    <nav
+      className="fixed left-0 top-0 h-[100dvh] w-12 md:w-16 bg-transparent z-50 flex flex-col justify-between items-center py-4 select-none"
+      style={{ backgroundColor: "transparent", backgroundImage: "none", boxShadow: "none" }}
+    >
       {/* Top Links */}
       <div className="flex flex-col items-center gap-4 md:gap-5 mt-2">
         {navLinks.map((link) => {

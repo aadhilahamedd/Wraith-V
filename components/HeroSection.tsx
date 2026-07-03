@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="relative flex items-center justify-center h-screen overflow-hidden bg-black">
+    <section id="hero" className="relative flex items-center justify-center h-screen overflow-hidden">
       {/* Background Image with subtle Ken Burns zoom animation */}
       <motion.div 
         className="absolute inset-0 z-0 pointer-events-none"
@@ -30,7 +30,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 bg-radial-gradient(circle_at_center,rgba(0,0,0,0.2),rgba(0,0,0,0.8)) z-10 pointer-events-none" />
 
       {/* Hero Content */}
-      <div className="relative z-20 text-center max-w-4xl px-4 flex flex-col items-center">
+      <div className="relative z-20 text-center max-w-4xl pl-16 pr-4 md:px-4 flex flex-col items-center">
         <motion.h1
           className="text-7xl md:text-[9rem] font-bold text-white tracking-wider font-headline leading-none select-none drop-shadow-[0_5px_15px_rgba(0,0,0,0.5)]"
           initial={{ opacity: 0, y: 50 }}

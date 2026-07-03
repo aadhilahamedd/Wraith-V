@@ -9,13 +9,11 @@ export default function Home() {
   return (
     <main className="bg-black text-white min-h-screen flex flex-col">
       <HeroSection />
-      <div className="pl-16 md:pl-20">
-        <FeaturedMusic />
-        <MerchSection />
-        <SignupSection />
-        <ContactSection />
-        <Footer />
-      </div>
+      <FeaturedMusic />
+      <MerchSection />
+      <SignupSection />
+      <ContactSection />
+      <Footer />
     </main>
   );
 }

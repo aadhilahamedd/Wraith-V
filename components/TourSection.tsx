@@ -19,7 +19,7 @@ const tourDates: TourDate[] = [
 
 export default function TourSection() {
   return (
-    <section className="py-24 bg-black text-white border-t border-white/5 relative" id="tour">
+    <section className="py-24 text-white border-t border-white/5 relative" id="tour">
       {/* Glow effect */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-white/[0.02] rounded-full filter blur-[150px] pointer-events-none" />
 

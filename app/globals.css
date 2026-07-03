@@ -65,3 +65,10 @@ button:hover [class*="text-caution-yellow"],
 .space-y-16 > div:hover .text-caution-yellow {
   filter: grayscale(0%);
 }
+
+/* Force navbar transparency across all pages */
+nav {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}

@@ -38,7 +38,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${anton.variable} ${michroma.variable} h-full antialiased scroll-smooth`}
+      className={`${geistSans.variable} ${geistMono.variable} ${anton.variable} ${michroma.variable} h-full antialiased scroll-smooth overflow-x-hidden`}
     >
       <body className="min-h-screen bg-black text-white relative overflow-x-hidden font-sans">
         <Navbar />
