@@ -19,7 +19,7 @@ export default function MerchPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
-            <h1 className="text-5xl md:text-7xl font-bold tracking-wider font-headline uppercase">
+            <h1 className="text-2xl md:text-4xl font-bold tracking-wider font-headline uppercase whitespace-nowrap">
               Official Store
             </h1>
             <p className="text-white/40 tracking-[0.3em] uppercase text-xs mt-3 font-light">
