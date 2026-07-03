@@ -62,9 +62,6 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              <div className="mt-12 lg:mt-0 pt-8 border-t border-white/5 text-xs text-white/30 tracking-widest font-mono uppercase">
-                // DESIGNED BY ANTIGRAVITY FOR WRAITH V
-              </div>
             </motion.div>
 
             {/* Quick Contact Form */}
